@@ -1,0 +1,10 @@
+mise.toml
+
+# Binaries
+*.exe
+
+# Inputs
+logs
+
+# Outputs
+*.csv
